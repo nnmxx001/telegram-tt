@@ -129,7 +129,7 @@
     "telegraph-node": "^1.0.4",
     "tsx": "^4.11.0",
     "typescript": "^5.4.5",
-    "webpack": "^5.91.0",
+    "webpack": "^5.99.5",
     "webpack-dev-server": "^5.0.4"
   },
   "dependencies": {
