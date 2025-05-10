@@ -127,7 +127,7 @@
     "stylelint-high-performance-animation": "^1.10.0",
     "stylelint-selector-tag-no-without-class": "^3.0.1",
     "telegraph-node": "^1.0.4",
-    "tsx": "^4.11.0",
+    "tsx": "^4.19.3",
     "typescript": "^5.4.5",
     "webpack": "^5.91.0",
     "webpack-dev-server": "^5.0.4"
